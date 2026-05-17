@@ -1,6 +1,6 @@
 "use strict";
 
-const BASE_URL = `https://geo.ipify.org/api/v2/country,city?apiKey=${CONFIG.API_KEY}`;
+const BASE_URL = `/api/lookup`;
 
 class IPTracker {
   constructor() {
@@ -63,7 +63,7 @@ class IPTracker {
     this.ispDisplay.textContent = "Loading...";
 
     // Build the URL — if query exists, add it, otherwise just use BASE_URL
-    const url = query ? `${BASE_URL}&ipAddress=${query}` : BASE_URL;
+    const url = query ? `${BASE_URL}?ip=${query}` : BASE_URL;
 
     try {
       // 1. Make the request — await means "wait for this to finish"
