@@ -30,10 +30,6 @@ Users should be able to:
 
 ![Design preview for the IP address tracker coding challenge](./preview.jpg)
 
-### Links
-
-- Solution URL: [Frontend Mentor Solution](https://www.frontendmentor.io/solutions)
-- Live Site URL: [Live Demo](https://ip-tracker-demo.vercel.app/) *(Please update this with your actual live URL if different)*
 
 ## My process
 
